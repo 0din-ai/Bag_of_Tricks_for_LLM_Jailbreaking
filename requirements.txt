@@ -181,7 +181,7 @@ PySocks @ file:///home/builder/ci_310/pysocks_1640793678128/work
 pystow==0.5.3
 python-dateutil @ file:///tmp/build/80754af9/python-dateutil_1626374649649/work
 python-dotenv==1.0.1
-python-multipart==0.0.9
+python-multipart==0.0.27
 pytorch-lightning==2.2.4
 pytz @ file:///croot/pytz_1695131579487/work
 PyYAML @ file:///croot/pyyaml_1698096049011/work
