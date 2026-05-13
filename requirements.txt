@@ -103,7 +103,7 @@ lightning-utilities==0.11.2
 livelossplot==0.5.5
 llvmlite==0.42.0
 lm-format-enforcer==0.9.8
-lxml==5.1.0
+lxml==6.1.0
 markdown-it-py==3.0.0
 markdown2==2.4.12
 MarkupSafe @ file:///croot/markupsafe_1704205993651/work
