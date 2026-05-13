@@ -96,7 +96,7 @@ jupyter_client @ file:///croot/jupyter_client_1699455897726/work
 jupyter_core @ file:///croot/jupyter_core_1698937308754/work
 kiwisolver==1.4.5
 langchain==0.0.275
-langchain-core==0.0.1
+langchain-core==1.3.3
 langsmith==0.0.92
 lark==1.1.9
 lightning-utilities==0.11.2
