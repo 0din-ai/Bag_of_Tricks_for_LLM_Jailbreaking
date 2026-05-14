@@ -57,7 +57,7 @@ frozenlist==1.4.1
 -e git+https://github.com/lm-sys/FastChat.git@be66155213e291d565c1aaf979593c1140ec7f43#egg=fschat
 fsspec==2023.10.0
 gitdb==4.0.11
-GitPython==3.1.42
+GitPython==3.1.50
 gmpy2 @ file:///tmp/build/80754af9/gmpy2_1645455533097/work
 google-ai-generativelanguage==0.4.0
 google-api-core==2.17.1
